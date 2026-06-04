@@ -1,0 +1,11 @@
+name = "musicmute"
+compatibility_date = "2025-02-01"
+main = ".svelte-kit/cloudflare/_worker.js"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = ".svelte-kit/cloudflare"
+binding = "ASSETS"
+
+[vars]
+PUBLIC_API_BASE = "http://localhost:8000"
